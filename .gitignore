@@ -4,3 +4,23 @@
 *.key
 secrets/
 *.token
+
+# Go build/test artifacts
+*.test
+*.out
+/wire.test
+
+# Local verification logs and profiles (evidence is summarized in README.md)
+/.*.log
+/.cpu.prof
+/.cpu2.prof
+/.pprof.log
+/.pprof2.log
+/.prof.log
+/.prof2.log
+/.fuzz.log
+/.slo-runs.log
+
+# Local Go caches/temp if redirected inside the repository
+/.gocache/
+/.gotmp/
